@@ -1,3 +1,10 @@
 from django.contrib import admin
+from guardian.admin import GuardedModelAdmin
+from .models import Post
 
-# Register your models here.
+
+class PostAdmin(GuardedModelAdmin):
+    list_display = ('name',)
+
+
+admin.site.register(Post, PostAdmin)

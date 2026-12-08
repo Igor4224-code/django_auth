@@ -8,4 +8,4 @@ class CreatePostView(PermissionRequiredMixin, CreateView):
     permission_required = 'blog.add_post'
     model = Post
     fields = ('name', 'content')
-    template_name = 'post_html'
+    template_name = 'post.html'
